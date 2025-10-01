@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "route": "/app/*",
+      "allowedRoles": ["authenticated"]
+    },
+    {
+      "route": "/admin/*",
+      "allowedRoles": ["MDM.Admin"]
+    },
+    {
+      "route": "/embed/chat",
+      "allowedRoles": ["anonymous"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "q-1": {
+    "id": "q-1",
+    "payload": {
+      "total": {
+        "min": 100.0,
+        "target": 120.0,
+        "max": 140.0
+      }
+    },
+    "status": "draft"
+  }
+}

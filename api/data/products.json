@@ -1,0 +1,52 @@
+{
+  "9a3f7e04-9304-440d-9c58-62017b1af73d": {
+    "title": "Test Product",
+    "status": "draft",
+    "id": "9a3f7e04-9304-440d-9c58-62017b1af73d"
+  },
+  "aa28d83d-7488-4783-b063-d61716b217f7": {
+    "title": "Searchable Product",
+    "status": "published",
+    "id": "aa28d83d-7488-4783-b063-d61716b217f7"
+  },
+  "3b17ed3b-358e-4dbc-becb-e54102b289aa": {
+    "title": "Test Product",
+    "status": "draft",
+    "id": "3b17ed3b-358e-4dbc-becb-e54102b289aa"
+  },
+  "db9f1970-a033-4a72-a322-b2e17b16ffb1": {
+    "title": "Searchable Product",
+    "status": "published",
+    "id": "db9f1970-a033-4a72-a322-b2e17b16ffb1"
+  },
+  "ceb45b9a-b01a-4653-805f-8aad39e5933a": {
+    "title": "Test Product",
+    "status": "draft",
+    "id": "ceb45b9a-b01a-4653-805f-8aad39e5933a"
+  },
+  "01aab243-8d2d-4c65-a366-0a8797ab5742": {
+    "title": "Searchable Product",
+    "status": "published",
+    "id": "01aab243-8d2d-4c65-a366-0a8797ab5742"
+  },
+  "6fb97e44-0d34-4e80-8ccd-1802233ef074": {
+    "title": "Test Product",
+    "status": "draft",
+    "id": "6fb97e44-0d34-4e80-8ccd-1802233ef074"
+  },
+  "79f3a82c-a40b-433e-a821-c9634267017b": {
+    "title": "Searchable Product",
+    "status": "published",
+    "id": "79f3a82c-a40b-433e-a821-c9634267017b"
+  },
+  "8fe8815f-43f4-4938-8dac-2d61a756e04e": {
+    "title": "Test Product",
+    "status": "draft",
+    "id": "8fe8815f-43f4-4938-8dac-2d61a756e04e"
+  },
+  "6ff383fd-57f3-45b7-af5f-a42eea4a44f1": {
+    "title": "Searchable Product",
+    "status": "published",
+    "id": "6ff383fd-57f3-45b7-af5f-a42eea4a44f1"
+  }
+}

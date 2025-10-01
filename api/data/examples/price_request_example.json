@@ -1,0 +1,20 @@
+{
+  "customer_id": "cust_123",
+  "items": [
+    {
+      "sku": "DECK-001",
+      "qty": 10,
+      "attributes": { "color": "brown", "size": "12x12" }
+    },
+    {
+      "sku": "RAIL-100",
+      "qty": 4,
+      "attributes": { "color": "white" }
+    }
+  ],
+  "context": {
+    "sales_rep": "rep_456",
+    "region": "northwest",
+    "date": "2025-09-30"
+  }
+}

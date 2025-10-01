@@ -1,0 +1,14 @@
+name: Deploy Functions (placeholder)
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Placeholder - build & deploy functions
+        run: echo "Add Functions build & deploy steps here"

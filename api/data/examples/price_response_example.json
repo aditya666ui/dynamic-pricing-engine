@@ -1,0 +1,26 @@
+{
+  "quote_id": "q_20250930_0001",
+  "items": [
+    {
+      "sku": "DECK-001",
+      "qty": 10,
+      "unit_price": 49.5,
+      "total_price": 495.0,
+      "min_price": 45.0,
+      "max_price": 60.0,
+      "reason": "volume discount applied"
+    },
+    {
+      "sku": "RAIL-100",
+      "qty": 4,
+      "unit_price": 29.0,
+      "total_price": 116.0,
+      "min_price": 25.0,
+      "max_price": 35.0,
+      "reason": "standard list"
+    }
+  ],
+  "subtotal": 611.0,
+  "tax": 61.1,
+  "total": 672.1
+}

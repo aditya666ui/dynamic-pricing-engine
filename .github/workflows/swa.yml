@@ -1,0 +1,14 @@
+name: Deploy SWA (placeholder)
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Placeholder - build and deploy SWA
+        run: echo "Add SWA build and deploy steps here"
